@@ -38,14 +38,15 @@
         "@type": "Person",
         "@id": "https://stevenabeebe.com/#person",
         "name": "Steven A. Beebe",
-        "url": "https://stevenabeebe.com/"
+        "url": "https://stevenabeebe.com/",
+        "award": "Scholar of the Year (2022), Religious Communication Association"
       },
       "publisher": {
         "@type": "Organization",
         "name": "Peter Lang",
         "url": "https://www.peterlang.com/"
       },
-      "datePublished": "2020-04-15",
+      "datePublished": "2020-04-06",
       "numberOfPages": 304,
       "inLanguage": "en",
       "isbn": "9781433172342",
@@ -89,7 +90,7 @@
         {
           "@type": "Offer",
           "availability": "https://schema.org/InStock",
-          "url": "https://www.amazon.com/dp/1433172343",
+          "url": "https://www.amazon.com/dp/1433172348",
           "seller": { "@type": "Organization", "name": "Amazon" }
         }
       ],
@@ -109,8 +110,7 @@
           "author": { "@type": "Person", "name": "Michael Ward" },
           "reviewBody": "A thoughtful, insightful, delightful book that informs, instructs and illuminates."
         }
-      ],
-      "award": "Scholar of the Year (2022), Religious Communication Association"
+      ]
     }
   ]
 }
@@ -389,6 +389,7 @@ h1 em{font-style:italic;font-weight:300;color:var(--gold-lt);font-size:.72em;let
 
 /* ---------- media ---------- */
 .mgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);margin-top:52px;border:1px solid var(--line)}
+@media(min-width:1041px){.mgrid .mcard:last-child:nth-child(3n+2){grid-column:span 2}}
 .mcard{
   background:var(--paper);padding:34px 30px 30px;text-decoration:none;
   display:flex;flex-direction:column;
@@ -939,11 +940,23 @@ footer .fline+.fline{margin-top:10px}
         <p>"Did Lewis &amp; Tolkien Plan to Write Together?" — the story of the lost book.</p>
         <span class="marrow">Read &rarr;</span>
       </a>
-      <a class="mcard" href="https://www.youtube.com/watch?v=BsoJ6Jz_2eE" target="_blank" rel="noopener">
-        <span class="mkind">Interview</span>
-        <h3>Pint with Jack</h3>
-        <p>Matt Bush and David Bates discuss the craft, the discoveries and HI TEA.</p>
-        <span class="marrow">Watch &rarr;</span>
+      <a class="mcard" href="https://www.pintswithjack.com/s3e27/" target="_blank" rel="noopener">
+        <span class="mkind">Podcast</span>
+        <h3>Pints with Jack</h3>
+        <p>David Bates talks with Beebe about the book and Lewis as a master communicator.</p>
+        <span class="marrow">Listen &rarr;</span>
+      </a>
+      <a class="mcard" href="https://www.theccsn.com/book-review-c-s-lewis-and-the-craft-of-communication/" target="_blank" rel="noopener">
+        <span class="mkind">Review</span>
+        <h3>Christianity &amp; Communication Studies Network</h3>
+        <p>A close review of the book's argument and its use in the classroom.</p>
+        <span class="marrow">Read &rarr;</span>
+      </a>
+      <a class="mcard" href="https://www.jstor.org/stable/48839401" target="_blank" rel="noopener">
+        <span class="mkind">Review</span>
+        <h3>VII: Journal of the Marion E. Wade Center</h3>
+        <p>The scholarly assessment from the Wade Center's own journal.</p>
+        <span class="marrow">Read &rarr;</span>
       </a>
       <a class="mcard" href="https://www.peterlang.com/document/1058473" target="_blank" rel="noopener">
         <span class="mkind">Publisher</span>
@@ -964,7 +977,8 @@ footer .fline+.fline{margin-top:10px}
       <div class="rule"></div>
       <p>
         Available worldwide through academic libraries, independent booksellers,
-        and major online retailers in three editions.
+        and major online retailers in three editions. Published by Peter Lang, New York, 2020.
+        XXXII + 304 pages, with foreword, bibliographical references and index.
       </p>
       <div class="formats">
         <div class="fmt">
@@ -977,14 +991,15 @@ footer .fline+.fline{margin-top:10px}
         </div>
         <div class="fmt">
           <b>eBook</b>
-          <span>ISBN 978-1-4331-7235-9<br>PDF &amp; ePUB</span>
+          <span>ISBN 978-1-4331-7235-9<br>PDF, ePUB &amp; Kindle</span>
         </div>
       </div>
       <div class="retail">
         <a href="https://www.peterlang.com/document/1058473" target="_blank" rel="noopener">Peter Lang &rarr;</a>
-        <a href="https://www.amazon.com/dp/1433172343" target="_blank" rel="noopener">Amazon &rarr;</a>
-        <a href="https://www.barnesandnoble.com/w/c-s-lewis-and-the-craft-of-communication-steven-a-beebe/1136421379" target="_blank" rel="noopener">Barnes &amp; Noble &rarr;</a>
+        <a href="https://www.amazon.com/dp/1433172348" target="_blank" rel="noopener">Amazon &rarr;</a>
         <a href="https://blackwells.co.uk/bookshop/product/9781433172342" target="_blank" rel="noopener">Blackwell's &rarr;</a>
+        <a href="https://books.google.com/books/about/C_S_Lewis_and_the_Craft_of_Communication.html?id=x_XwygEACAAJ" target="_blank" rel="noopener">Google Books &rarr;</a>
+        <a href="https://doi.org/10.3726/b15950" target="_blank" rel="noopener">DOI &rarr;</a>
       </div>
     </div>
     <div style="text-align:center">
@@ -1002,10 +1017,17 @@ footer .fline+.fline{margin-top:10px}
     <span class="eyebrow lt">Academic &amp; Media Inquiries</span>
     <h2>Speaking &amp; Permissions</h2>
     <p>
-      For lectures on C. S. Lewis, interviews, academic permissions, or desk copies:
+      Dr. Beebe speaks on C. S. Lewis and on a range of communication topics — including
+      &ldquo;A Leader's Skill in Listening,&rdquo; &ldquo;We've Got to Stop Meeting Like This!&rdquo;
+      and &ldquo;Audience-Centered Presentations&rdquo; — for conferences, universities,
+      congregations and corporate training programs.
+    </p>
+    <p>
+      For lectures, interviews, scholarly inquiries, academic permissions, or desk copies:
     </p>
     <div class="clinks">
       <a href="mailto:sbeebe@txstate.edu">sbeebe@txstate.edu</a>
+      <a href="https://www.linkedin.com/in/steven-beebe-6a875979/" target="_blank" rel="noopener">LinkedIn</a>
       <a href="https://stevenabeebe.com/">Steven A. Beebe Biography &rarr;</a>
       <a href="https://www.peterlang.com/document/1058473" target="_blank" rel="noopener">Peter Lang Permissions &rarr;</a>
     </div>
@@ -1015,7 +1037,7 @@ footer .fline+.fline{margin-top:10px}
 <!-- ================= FOOTER ================= -->
 <footer>
   <p class="fline">
-    &copy; 2026 Steven A. Beebe &middot;
+    &copy; <span id="yr">2026</span> Steven A. Beebe &middot; All rights reserved &middot; Author photograph &copy; Lancia E. Smith &middot;
     <em>C. S. Lewis and the Craft of Communication</em> (Peter Lang, 2020)
   </p>
   <p class="fline">
@@ -1027,9 +1049,10 @@ footer .fline+.fline{margin-top:10px}
 <script>
 /* Solid nav on scroll */
 const nav = document.getElementById('nav');
-window.addEventListener('scroll', () => {
-  nav.classList.toggle('solid', window.scrollY > 40);
-}, {passive:true});
+const setNav = () => nav.classList.toggle('solid', window.scrollY > 40 || document.getElementById('navlinks').classList.contains('open'));
+window.addEventListener('scroll', setNav, {passive:true});
+setNav();
+document.getElementById('yr').textContent = new Date().getFullYear();
 
 /* Mobile drawer toggle */
 const burger = document.getElementById('burger');
@@ -1038,12 +1061,14 @@ burger.addEventListener('click', () => {
   const open = navlinks.classList.toggle('open');
   burger.classList.toggle('open', open);
   burger.setAttribute('aria-expanded', open);
+  setNav();
 });
 navlinks.querySelectorAll('a').forEach(a => {
   a.addEventListener('click', () => {
     navlinks.classList.remove('open');
     burger.classList.remove('open');
     burger.setAttribute('aria-expanded', 'false');
+    setNav();
   });
 });
 
