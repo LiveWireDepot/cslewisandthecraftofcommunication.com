@@ -1,3 +1,0 @@
-# Keep the free test address out of search results.
-https://:project.:subdomain.workers.dev/*
-  X-Robots-Tag: noindex
