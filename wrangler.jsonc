@@ -1,0 +1,10 @@
+{
+  // Cloudflare Workers static site. A push to main deploys it (Workers Builds).
+  // single-page-application replaces Netlify's "/* /index.html 200" rule.
+  "name": "cslewisandthecraftofcommunication",
+  "compatibility_date": "2026-12-29",
+  "assets": {
+    "directory": "./",
+    "not_found_handling": "single-page-application"
+  }
+}
